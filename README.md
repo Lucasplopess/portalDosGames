@@ -1,88 +1,53 @@
 # 🎮 Portal dos Games
 
-Bem-vindo ao **Portal dos Games**, um site criado para apresentar
-diversos gêneros de jogos, notícias, produtos e páginas informativas,
-utilizando **HTML, CSS e JavaScript**.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-------------------------------------------------------------------------
+Site de games com páginas por gênero, notícias, produtos e contato. Projeto educacional desenvolvido na faculdade para praticar estruturação de páginas e estilização.
 
-## 📁 Estrutura do Projeto
+## 🖥️ Páginas
 
-    /
-    ├── css/
-    │   ├── style.css
-    │   ├── styleglobal.css
-    │   ├── stylecontato.css
-    │   ├── style-noticia.css
-    │   ├── style-pag-fps.css
-    │   └── style-produtos.css
-    │
-    ├── js/
-    │   ├── mobile-navbar.js
-    │   ├── fadeinsection.js
-    │   └── carrinho.js
-    │
-    ├── img/
-    │   └── (imagens utilizadas no site)
-    │
-    ├── noticias/
-    │   ├── noticiacodops7.html
-    │   └── noticiagta6.html
-    │
-    ├── index.html
-    ├── fps.html
-    ├── rpg.html
-    ├── produtos.html
-    └── contato.html
-
-------------------------------------------------------------------------
-
-## 🖥️ Páginas Principais
-
--   **index.html** -- Página inicial\
--   **fps.html** -- Página do gênero FPS\
--   **rpg.html** -- Página do gênero RPG\
--   **produtos.html** -- Página de produtos\
--   **contato.html** -- Página de contato\
--   **noticias/** -- Páginas de notícias
-
-------------------------------------------------------------------------
-
-## 🚀 Como Executar
-
-1.  Clone o repositório:
-
-    ``` bash
-    git clone https://github.com/Lucasplopess/portalDosGames.git
-    ```
-
-2.  Abra o arquivo **index.html** em qualquer navegador.
-
-------------------------------------------------------------------------
-
-## 🛠️ Tecnologias Utilizadas
-
--   **HTML5**
--   **CSS3**
--   **JavaScript (Vanilla)**
-
-------------------------------------------------------------------------
+- **index.html** — página inicial
+- **fps.html** — gênero FPS
+- **rpg.html** — gênero RPG
+- **produtos.html** — produtos
+- **contato.html** — contato
+- **noticias/** — páginas de notícias (GTA VI, COD Black Ops 7)
 
 ## ⭐ Funcionalidades
 
--   Menu responsivo (hamburger menu)
--   Animações de fade-in
--   Sistema simples de carrinho
--   Páginas dedicadas por gênero de jogo
--   Páginas de notícias
+- Menu responsivo (hamburger)
+- Animações de fade-in ao rolar a página
+- Carrinho simples na página de produtos
+- Layout com CSS organizado por página
 
+## 📁 Estrutura
 
-------------------------------------------------------------------------
+```
+portalDosGames/
+├── css/          # folhas de estilo por página
+├── js/           # scripts do menu, animações e carrinho
+├── img/          # imagens do site
+├── noticias/     # páginas de notícias
+├── index.html
+├── fps.html
+├── rpg.html
+├── produtos.html
+└── contato.html
+```
+
+## 🚀 Como executar
+
+```bash
+git clone https://github.com/Lucasplopess/portalDosGames.git
+```
+
+Depois abra o arquivo `index.html` em qualquer navegador.
 
 ## 📜 Licença
 
-Projeto desenvolvido para **fins educacionais** (faculdade).\
-Uso livre para estudo e aprimoramento.
+Projeto para fins educacionais. Uso livre para estudo.
 
-------------------------------------------------------------------------
+---
 
+Feito por [Lucas Lopes](https://github.com/Lucasplopess) · [LinkedIn](https://linkedin.com/in/lucasplopess)
